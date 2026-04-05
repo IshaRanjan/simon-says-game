@@ -1,4 +1,4 @@
-# Simon Says Game 🎮
+# Simon Says Game 
 
 A simple memory game built using HTML, CSS and JavaScript.
 
@@ -9,4 +9,4 @@ A simple memory game built using HTML, CSS and JavaScript.
 4. The sequence increases every level
 
 ## Live Demo
-https://your-username.github.io/simon-says-game/
+https://isharanjan.github.io/simon-says-game/
